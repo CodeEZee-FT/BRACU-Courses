@@ -82,7 +82,6 @@ def specialKeyListener(key, x, y):
 
 def mouseListener(button, state, x, y):
     global show_instructions
-
     
     # Check if clicking on info button - calculate button bounds to match display()
     button_size = min(W_Width, W_Height) * 0.04
